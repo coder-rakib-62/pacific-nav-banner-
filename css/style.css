@@ -1,0 +1,145 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+/*------ common css part start  --------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: 0;
+}
+ul,
+ol {
+  list-style: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+}
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+img {
+  width: 100%;
+  max-width: 100%;
+  vertical-align: middle;
+}
+:root {
+  --open: "Open Sans", sans-serif;
+  --text-color: #676767;
+  --green-color: #89d32a;
+}
+/*------ common css part end  --------*/
+/*------- navbar part start ------*/
+.main-menu {
+  padding: 0;
+}
+.main-menu ul {
+  gap: 20px;
+}
+.main-menu ul :hover {
+  color: var(--green-color) !important;
+}
+.main-menu ul li a {
+  font-size: 16px;
+  font-weight: 400;
+  font-family: var(--open);
+  color: var(--text-color) !important;
+}
+.navbar-button {
+  padding: 15px 30px;
+  background: #89d32a;
+  color: #fff;
+  border-radius: 10px;
+  font-size: 20px;
+  font-family: var(--open);
+  font-weight: 700;
+  transition: all linear 0.4s;
+}
+.navbar-button:hover {
+  background: #fff;
+  color: #89d32a;
+  /* border: 1px solid #89d32a; */
+}
+/*------- navbar part end ------*/
+/*---------- banner part start -----------*/
+#banner {
+  padding-top: 120px;
+  position: relative;
+}
+.banner-text h1 {
+  font-size: 70px;
+  font-weight: 700;
+  font-family: var(--open);
+  color: #313131;
+  line-height: 90px;
+  letter-spacing: 0.2px;
+}
+span {
+  color: #fff;
+  background: #313131;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 70px;
+  font-weight: 700;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid;
+  animation: type 1.5s steps(90) 1.5s 1 normal both, cursor 1s step-end infinite;
+  position: relative;
+  display: inline-block;
+}
+
+@keyframes type {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 585px;
+  }
+}
+
+@keyframes cursor {
+  50% {
+    border-color: transparent;
+  }
+}
+.banner-text p {
+  padding-top: 40px;
+  padding-bottom: 40px;
+  font-size: 20px;
+  font-weight: 400;
+  font-family: var(--open);
+  color: var(--text-color);
+  line-height: 36px;
+}
+.banner-text button {
+  padding: 15px 31px;
+  background: #89d32a;
+  color: #fff;
+  border-radius: 10px;
+  font-size: 20px;
+  font-family: var(--open);
+  font-weight: 700;
+  border: none;
+  transition: all linear 0.4s;
+}
+.banner-text button:hover {
+  background: #fff;
+  color: #89d32a;
+  border: 1px solid black;color-scheme: ;
+}
+.banner-image {
+  width: 573px;
+  position: absolute;
+  top: 44px;
+  right: 0;
+}
+/*--------- banner part end  ----------*/
